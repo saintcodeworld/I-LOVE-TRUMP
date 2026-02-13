@@ -1,0 +1,26 @@
+{
+  "name": "ilove-trump-token",
+  "version": "1.0.0",
+  "description": "A Solana memecoin celebrating Donald Trump",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/ilove-trump-token.git"
+  },
+  "keywords": [
+    "solana",
+    "memecoin",
+    "trump",
+    "cryptocurrency"
+  ],
+  "author": "Project Creator",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.5.2"
+  }
+}
